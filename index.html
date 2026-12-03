@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lumze Nourish</title>
+  <meta name="description" content="Lumze Nourish — a calm, ADHD-friendly meal planner, recipe library, grocery list and pantry tracker.">
+  <meta name="theme-color" content="#fbf6f0">
+  <meta name="color-scheme" content="light">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="img/icon-192.png">
+  <link rel="preload" href="fonts/nunito-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="app" id="app">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#/today" aria-label="Lumze Nourish home">
+        <span class="brand-mark" id="brandMark"></span>
+        <span class="brand-text"><b>Nourish</b><small>by Lumze</small></span>
+      </a>
+      <nav class="nav" id="sideNav"></nav>
+      <div class="side-foot" id="sideFoot"></div>
+    </aside>
+    <div class="main-col">
+      <header class="topbar" id="topbar">
+        <a class="brand brand-sm" href="#/today" aria-label="Lumze Nourish home"><span class="brand-mark" id="brandMarkSm"></span><b>Nourish</b></a>
+        <div class="topbar-right" id="topbarRight"></div>
+      </header>
+      <main id="main" class="main" tabindex="-1"></main>
+    </div>
+    <nav class="bottom-nav" id="bottomNav" aria-label="Main navigation"></nav>
+  </div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <div id="boot" class="boot"><div class="boot-dot"></div><p>Loading your kitchen…</p></div>
+  <noscript><p style="padding:2rem;font-family:sans-serif">Lumze Nourish needs JavaScript enabled to run.</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "Lumze Nourish — Meal Planner",
+  "short_name": "Nourish",
+  "description": "A calm, ADHD-friendly meal planner, recipe library, grocery list and pantry tracker.",
+  "start_url": "./index.html#/today",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fbf6f0",
+  "theme_color": "#fbf6f0",
+  "categories": ["food", "lifestyle", "productivity"],
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
